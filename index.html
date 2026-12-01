@@ -306,7 +306,7 @@
             responseBox.textContent = "Thinking...";
 
             try {
-              #  const res = await fetch("http://localhost:8000/ask_ai", {
+              /*  const res = await fetch("http://localhost:8000/ask_ai", {*/
                     const res = await fetch("https://smart-quiz-backend-nu.vercel.app/ask_ai", {
                     method: "POST",
                     headers: {
@@ -608,7 +608,7 @@
                 try {
                     console.log(questionText)
                     
-                    #const res = await fetch("http://localhost:8000/help_ai", {
+                    /* const res = await fetch("http://localhost:8000/help_ai", { */
                         const res = await fetch("https://smart-quiz-backend-nu.vercel.app/help_ai", {
                         method: "POST",
                         headers: {
