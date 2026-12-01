@@ -605,10 +605,11 @@
 
                 const alertDiv = document.createElement("div");
                 alertDiv.classList.add("alert", "alert-success")
-                alertDiv.textContent = "Submitted! You can access the score report under 'My Submissions'"
+                // alertDiv.textContent = "Submitted! You can access the score report under 'My Submissions'"
+                alertDiv.textContent = "Points awarded. Scoreboard updated! Your journey continues..."
 
                 helpMessage.appendChild(alertDiv);
-                setTimeout(() => alertDiv.remove(), 5000);
+                setTimeout(() => alertDiv.remove(), 10000);
             }
 
             async function needHelp(questionText, courseName) {
