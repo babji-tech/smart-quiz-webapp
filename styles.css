@@ -703,3 +703,18 @@ RESPONSIVE
     font-weight:bold;
 
 }
+
+/*   social media icons */
+.social-icons {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  margin-top: 8px;
+}
+.social-icons a {
+  text-decoration: none;
+}
+.social-icons a:hover i {
+  transform: scale(1.2);
+  transition: transform 0.2s;
+}
