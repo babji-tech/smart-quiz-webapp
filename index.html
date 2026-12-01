@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tiny Tasks Massive Mission</title>
+    <link rel="stylesheet" href="styles.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</head>
+
+<body>
+
+    <header class="header">
+
+        <div class="logo">
+            <img src="NIIT Logo.png" alt="NIIT AI">
+        </div>
+
+        <div class="user-text">
+            <strong>Tiny Tasks Massive Mission</strong>
+        </div>
+
+        <div class="header-right">
+
+            <div class="bell">
+                🔔
+                <div class="bell-count">1</div>
+            </div>
+
+            <div class="user-box">
+
+                <div class="avatar"><img src="Image_by_magnifica.jpg"></div>
+
+                <div class="user-text">
+                    <small>Hello</small>
+                    <strong>Aspirant Name</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <div class="main">
+
+        <!-- LEFT -->
+
+        <aside class="sidebar">
+
+            <div class="profile-banner"></div>
+
+            <div class="profile">
+
+                <div class="profile-placeholder"><img src="Image_by_magnifica.jpg"></div>
+
+                <div class="learner">
+                    Find your Sprint
+                </div>
+
+                <div class="welcome">
+                    Aspirant Name
+                </div>
+
+            </div>
+
+
+            <div class="assignment">
+
+                <h3>
+                    How are you feeling in this moment?
+                </h3>
+
+                <div>
+                    Are you feeling good, okay, low or somewhere in between? <BR>
+                </div>
+
+
+                <div class="form-group">
+
+                    <label class="input-label" for="ShareHere">
+
+                    </label>
+
+                    <input type="text" id="ShareHere" class="input-box" placeholder="Share Here">
+
+                </div>
+                <button id="submitBtn">You Matter!</button>
+
+                <div id="responseBox" class="response-box"></div>
+            </div>
+
+
+            <div class="menu">
+
+                <div class="menu-item active">My Dashboard</div>
+                <div class="menu-item">My Programs</div>
+                <div class="menu-item">Messages</div>
+                <div class="menu-item">Learner Support</div>
+                <div class="menu-item">FAQs</div>
+
+            </div>
+
+
+
+        </aside>
+
+        <!-- CENTER -->
+
+        <main class="center">
+
+
+            <section class="sky-panel">
+                <section id="coursesList" class="courses grid-coursesgrid">
+
+                </section>
+                <section id="sprintsList" class="sprints grid-sprintsgrid">
+
+                </section>
+                <div class="container mt-3">
+                    <div id="selectedQuiz" btn-group>
+
+                    </div>
+                    <div id="ai_help" btn-group>
+
+                    </div>
+                    <div id="helpMessage"></div>
+                </div>
+                <div id="cloudGrid" class="cloud-grid" style="display:none">
+
+                    <button class="cloud-btn" onclick="cloudClick(6)">
+                        <div class="cloud-badge" data-level="6">0 &#9733;</div>
+                        <span>L6 Creator</span>
+                    </button>
+                    <div></div>
+                    <button class="cloud-btn" onclick="cloudClick(5)">
+                        <div class="cloud-badge" data-level="5">0 &#9733;</div>
+                        <span>L5 Creator</span>
+                    </button>
+                    <div></div>
+                    <button class="cloud-btn" onclick="cloudClick(4)">
+                        <div class="cloud-badge" data-level="4">0 &#9733;</div>
+                        <span>L4 Creator</span>
+                    </button>
+                    <div></div>
+                    <button class="cloud-btn" onclick="cloudClick(3)">
+                        <div class="cloud-badge" data-level="3">0 &#9733;</div>
+                        <span>L3 Creator</span>
+                    </button>
+                    <div></div>
+                    <button class="cloud-btn" onclick="cloudClick(2)">
+                        <div class="cloud-badge" data-level="2">0 &#9733;</div>
+                        <span>L2 Creator</span>
+                    </button>
+                    <div></div>
+                    <button class="cloud-btn" onclick="cloudClick(1)">
+                        <div class="cloud-badge" data-level="1">0 &#9733;</div>
+                        <span>L1 Creator</span>
+                    </button>
+                    <div></div>
+                </div>
+
+            </section>
+
+        </main>
+
+        <!-- RIGHT -->
+
+        <aside class="right-panel">
+
+            <div class="section-box">
+
+                <div class="section-title">
+                    Little Wins Big Progress
+                </div>
+
+                <div class="stats">
+
+                    <div class="stat">
+                        <div class="stat-number">25</div>
+                        <div class="stat-label">
+                            🏆Personal Bests
+                            <small>Your longest streaks</small>
+
+                        </div>
+                    </div>
+
+                    <div class="stat">
+                        <div class="stat-number">1</div>
+                        <div class="stat-label">
+
+                            🎁Milestone Unlocks
+                            <small>Weekly achievements</small>
+
+                        </div>
+                    </div>
+
+                    <div class="stat">
+                        <div class="stat-number">0</div>
+                        <div class="stat-label">
+                            ⚡Momentum Points
+                            <small>Points earned through effort</small>
+                        </div>
+                    </div>
+
+
+                    <div class="stat">
+                        <div class="stat-number">12</div>
+                        <div class="stat-label">
+                            🔥Streak in Motion
+                            <small>Your current momentum</small>
+                        </div>
+                    </div>
+
+                    <div class="stat">
+                        <div class="stat-number">1</div>
+                        <div class="stat-label">
+                            🚀Comeback Rewards
+                            <small>Rewards for returning</small>
+                        </div>
+                    </div>
+
+                    <div class="stat">
+                        <div class="stat-number">0</div>
+                        <div class="stat-label">
+                            💡Helpful Boosts
+                            <small>Hints used along the way</small>
+                        </div>
+                    </div>
+
+                    <div class="stat">
+                        <div class="stat-number">0</div>
+                        <div class="stat-label">
+                            🃏 Flexibility Tokens
+                            <small>For switching tasks</small>
+                        </div>
+                    </div>
+
+
+
+                    <div class="stat">
+                        <div class="stat-number">1</div>
+                        <div class="stat-label">
+                            🔄 Quest Swaps
+                            <small>Changing tasks</small>
+                        </div>
+                    </div>
+
+
+
+                </div>
+
+            </div>
+            <div class="section-box">
+
+                <div class="section-title">
+                    ATTENDANCE DETAILS
+                </div>
+
+                <div class="stats">
+
+                    <div class="stat">
+                        <div class="stat-number">25%</div>
+                        <div class="stat-label">
+                            Attendance
+                        </div>
+                    </div>
+
+                    <div class="stat">
+                        <div class="stat-number">1/4</div>
+                        <div class="stat-label">
+                            Sessions Attended
+                        </div>
+                    </div>
+
+                </div>
+
+
+
+        </aside>
+
+    </div>
+
+
+
+    <script>
+        /* connect to llm STARTS */
+        const input = document.getElementById("ShareHere");
+        const button = document.getElementById("submitBtn");
+        const responseBox = document.getElementById("responseBox");
+
+        async function askAI() {
+            const prompt = input.value.trim();
+
+            if (!prompt) {
+                responseBox.textContent = "Please share how you're feeling first.";
+                return;
+            }
+
+            button.disabled = true;
+            responseBox.textContent = "Thinking...";
+
+            try {
+                const res = await fetch("http://localhost:8000/ask_ai", {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json"
+                    },
+                    body: JSON.stringify({ prompt: prompt })
+                });
+
+                if (!res.ok) {
+                    throw new Error("Server error: " + res.status);
+                }
+
+                const data = await res.json();
+
+                // Adjust this line to match your backend's response shape
+                responseBox.textContent = data.response ?? JSON.stringify(data);
+
+            } catch (err) {
+                responseBox.textContent = "Something went wrong: " + err.message;
+            } finally {
+                button.disabled = false;
+            }
+        }
+
+        button.addEventListener("click", askAI);
+
+        // Optional: submit when pressing Enter in the input
+        input.addEventListener("keydown", (e) => {
+            if (e.key === "Enter") askAI();
+        });
+        /* connect to llm ENDS */
+        /* loading courses, sprints, questions STARTS */
+        const coursesList = document.getElementById("coursesList");
+        const sprintsList = document.getElementById("sprintsList");
+        const cloudGrid = document.getElementById("cloudGrid");
+        const selectedQuiz = document.getElementById("selectedQuiz");
+
+        const LEVEL_NAMES = {
+            1: "L1 Retriever",
+            2: "L2 Explorer",
+            3: "L3 Executor",
+            4: "L4 Analyzer",
+            5: "L5 Evaluator",
+            6: "L6 Creator"
+        };
+
+        let allRecords = [];
+        let selectedCourse = null;
+        let selectedSprint = null;
+
+        async function loadCourses() {
+            coursesList.textContent = "Loading courses...";
+            try {
+
+                const res = await fetch("https://smart-quiz-json-server.onrender.com/questions");
+                // const res = await fetch("http://localhost:3000/questions");
+                if (!res.ok) throw new Error("Server error: " + res.status);
+
+                const data = await res.json();
+                allRecords = Array.isArray(data) ? data : [data];
+
+                const courseNames = [...new Set(allRecords.map(item => item.course))];
+                renderCourses(courseNames);
+            } catch (err) {
+                coursesList.textContent = "Could not load courses: " + err.message;
+            }
+        }
+
+        function renderCourses(courseNames) {
+            coursesList.innerHTML = "";
+            courseNames.forEach(name => {
+                const btn = document.createElement("button");
+                btn.className = "small-btn-coursesgrid";
+                btn.textContent = name;
+                btn.addEventListener("click", () => onCourseClick(name, btn));
+                coursesList.appendChild(btn);
+            });
+        }
+
+        function onCourseClick(courseName, clickedBtn) {
+            selectedCourse = courseName;
+            selectedSprint = null;
+
+            cloudGrid.style.display = "none";
+            selectedQuiz.innerHTML = "";
+
+            coursesList.querySelectorAll(".course-btn").forEach(b => b.classList.remove("active"));
+            clickedBtn.classList.add("active");
+
+            const sprintNames = [
+                ...new Set(
+                    allRecords.filter(item => item.course === courseName).map(item => item.sprint)
+                )
+            ];
+            renderSprints(sprintNames);
+        }
+
+        function renderSprints(sprintNames) {
+            sprintsList.innerHTML = "";
+            sprintNames.forEach(name => {
+                const btn = document.createElement("button");
+                btn.className = "small-btn-sprintsgrid";
+                btn.textContent = name;
+                btn.addEventListener("click", () => onSprintClick(name, btn));
+                sprintsList.appendChild(btn);
+            });
+        }
+
+        function onSprintClick(sprintName, clickedBtn) {
+            selectedSprint = sprintName;
+
+            sprintsList.querySelectorAll(".sprint-btn").forEach(b => b.classList.remove("active"));
+            clickedBtn.classList.add("active");
+
+            selectedQuiz.innerHTML = "";
+
+            const record = allRecords.find(
+                r => r.course === selectedCourse && r.sprint === sprintName
+            );
+            updateBadges(record);
+
+            cloudGrid.style.display = "";   // show level buttons
+        }
+
+        function updateBadges(record) {
+            document.querySelectorAll(".cloud-badge").forEach(badge => {
+                const level = Number(badge.dataset.level);
+                const count = record
+                    ? record.questions.filter(q => Number(q.difficulty_level) === level).length
+                    : 0;
+                badge.innerHTML = `${count} &#9733;`;
+                badge.closest(".cloud-btn").disabled = count === 0;
+            });
+        }
+
+        // Called from the cloud buttons: onclick="cloudClick(6)"
+        function cloudClick(level) {
+            const record = allRecords.find(
+                r => r.course === selectedCourse && r.sprint === selectedSprint
+            );
+            if (!record) return;
+
+            const filtered = record.questions.filter(
+                q => Number(q.difficulty_level) === level
+            );
+
+            cloudGrid.style.display = "none";   // hide the level grid
+            renderQuestions(level, filtered);
+        }
+
+        function renderQuestions(level, questions) {
+            selectedQuiz.innerHTML = "";
+
+            const levelName = LEVEL_NAMES[level];
+            let currentIndex = 0;
+            const answers = new Array(questions.length).fill(""); // one answer per question
+
+            // Heading
+            const title = document.createElement("h3");
+            title.textContent = `${selectedCourse} - ${selectedSprint} - ${levelName}`;
+            selectedQuiz.appendChild(title);
+
+            // Back button
+            const backBtn = document.createElement("button");
+            backBtn.textContent = "← Back to levels";
+            backBtn.classList.add("btn", "btn-info")
+
+
+            backBtn.addEventListener("click", () => {
+                selectedQuiz.innerHTML = "";
+                cloudGrid.style.display = "";
+            });
+            selectedQuiz.appendChild(backBtn);
+
+            if (questions.length === 0) {
+                const empty = document.createElement("p");
+                empty.textContent = "No questions available for this level.";
+                selectedQuiz.appendChild(empty);
+                return;
+            }
+
+            // 1. Question number buttons (above)
+            const numberBar = document.createElement("div");
+            numberBar.className = "q-number-bar";
+            const numberBtns = questions.map((_, i) => {
+                const b = document.createElement("button");
+                b.classList.add("q-number-btn", "btn", "btn-primary")
+
+
+                b.textContent = i + 1;
+                b.addEventListener("click", () => showQuestion(i));
+                numberBar.appendChild(b);
+                return b;
+            });
+            selectedQuiz.appendChild(numberBar);
+
+            // 2. Selected question
+            const questionText = document.createElement("p");
+            questionText.className = "q-text";
+            selectedQuiz.appendChild(questionText);
+
+            // Need help button
+            const helpBtn = document.createElement("button");
+            helpBtn.classList.add("btn", "btn-info")
+            helpBtn.textContent = "Hint..!";
+            helpBtn.addEventListener("click", () => {
+                needHelp(questions[currentIndex].question, selectedCourse);
+            });
+            selectedQuiz.appendChild(helpBtn);
+
+            // 3. Answer box (below the question)
+            const answerBox = document.createElement("textarea");
+            ["contextmenu", "copy", "cut", "paste", "drop", "dragstart"].forEach(evt => {
+                answerBox.addEventListener(evt, e => e.preventDefault());
+            });
+            answerBox.className = "q-answer";
+            answerBox.rows = 1;
+            answerBox.placeholder = "Type your answer here";
+            answerBox.addEventListener("input", () => {
+                answers[currentIndex] = answerBox.value;
+                refreshStatus();
+            });
+            selectedQuiz.appendChild(answerBox);
+
+            // Previous / Next
+            const nav = document.createElement("div");
+            nav.className = "q-nav";
+            const prevBtn = document.createElement("button");
+            prevBtn.textContent = "Previous";
+            prevBtn.classList.add("btn", "btn-primary")
+            prevBtn.addEventListener("click", () => showQuestion(currentIndex - 1));
+            const nextBtn = document.createElement("button");
+            nextBtn.textContent = "Next";
+            nextBtn.classList.add("btn", "btn-primary")
+            nextBtn.addEventListener("click", () => showQuestion(currentIndex + 1));
+            nav.append(prevBtn, nextBtn);
+            selectedQuiz.appendChild(nav);
+
+            // 4. Submit
+            const submitQuizBtn = document.createElement("button");
+            submitQuizBtn.classList.add("btn", "btn-primary")
+            submitQuizBtn.textContent = "Submit";
+            submitQuizBtn.addEventListener("click", submitQuiz);
+            selectedQuiz.appendChild(submitQuizBtn);
+
+            const status = document.createElement("p");
+            status.className = "q-status";
+            selectedQuiz.appendChild(status);
+
+
+            function showQuestion(index) {
+                if (index < 0 || index >= questions.length) return;
+                currentIndex = index;
+
+                questionText.textContent = `Q${index + 1}. ${questions[index].question}`;
+                answerBox.value = answers[index];
+
+                numberBtns.forEach((b, i) => b.classList.toggle("active", i === index));
+                prevBtn.disabled = index === 0;
+                nextBtn.disabled = index === questions.length - 1;
+                refreshStatus();
+            }
+
+            function refreshStatus() {
+                // Mark answered questions on the number buttons
+                numberBtns.forEach((b, i) => {
+                    b.classList.toggle("answered", answers[i].trim() !== "");
+                });
+
+                const answeredCount = answers.filter(a => a.trim() !== "").length;
+                status.textContent = `Answered ${answeredCount} of ${questions.length}`;
+                submitQuizBtn.disabled = answeredCount < questions.length;
+            }
+
+            function submitQuiz() {
+                const result = {
+                    course: selectedCourse,
+                    sprint: selectedSprint,
+                    level: level,
+                    levelName: levelName,
+                    submittedAt: new Date().toISOString(),
+                    answers: questions.map((q, i) => ({
+                        questionNumber: i + 1,
+                        question: q.question,
+                        answer: answers[i].trim()
+                    }))
+                };
+
+                const jsonString = JSON.stringify(result, null, 2);
+                console.log(jsonString);
+
+                status.textContent = "Submitted! Check the console for the JSON.";
+            }
+
+            async function needHelp(questionText, courseName) {
+                console.log("Need help clicked");
+                console.log("Question:", questionText);
+                console.log("Course:", courseName);
+                try {
+                    console.log(questionText)
+                    const res = await fetch("http://localhost:8000/help_ai", {
+                        method: "POST",
+                        headers: {
+                            "Content-Type": "application/json"
+                        },
+                        body: JSON.stringify({ subject: courseName, prompt: questionText })
+                    });
+
+                    if (!res.ok) {
+                        const errBody = await res.text();
+                        console.error("Status:", res.status, errBody);
+                        throw new Error("Server error: " + res.status);
+                        throw new Error("Server error: " + res.status);
+                    }
+
+                    // const data1 = await res.json();                    
+                    // alert(data1.response ?? JSON.stringify(data));
+                    const data1 = await res.json();
+
+                    const helpMessage = document.getElementById("helpMessage");
+                    helpMessage.innerHTML = "";   // remove any previous message
+
+                    const alertDiv = document.createElement("div");
+                    alertDiv.classList.add("alert", "alert-success")
+                    alertDiv.textContent = data1.response ?? JSON.stringify(data1);
+
+                    helpMessage.appendChild(alertDiv);
+                    setTimeout(() => alertDiv.remove(), 5000);
+
+
+                } catch (err) {
+                    //responseBox.textContent = "Something went wrong: " + err.message;
+                    alert("Something went wrong: " + err.message)
+                } finally {
+                    button.disabled = false;
+                }
+
+                // Next step: call your backend here, e.g. POST to /ask_ai
+            }
+            showQuestion(0);
+        }
+
+        loadCourses();
+
+        /* loading courses, sprints, questions ENDS */
+    </script>
+
+</body>
+
+</html>
