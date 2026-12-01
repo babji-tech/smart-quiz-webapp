@@ -697,3 +697,9 @@ RESPONSIVE
 .small-btn-sprintsgrid:hover{
     transform:translateY(-4px);
 }
+
+.q-text{
+    font-size:20px;
+    font-weight:bold;
+
+}

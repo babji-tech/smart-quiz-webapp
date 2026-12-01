@@ -135,32 +135,32 @@
 
                     <button class="cloud-btn" onclick="cloudClick(6)">
                         <div class="cloud-badge" data-level="6">0 &#9733;</div>
-                        <span>L6 Creator</span>
+                        <span>L6</span>
                     </button>
                     <div></div>
                     <button class="cloud-btn" onclick="cloudClick(5)">
                         <div class="cloud-badge" data-level="5">0 &#9733;</div>
-                        <span>L5 Creator</span>
+                        <span>L5</span>
                     </button>
                     <div></div>
                     <button class="cloud-btn" onclick="cloudClick(4)">
                         <div class="cloud-badge" data-level="4">0 &#9733;</div>
-                        <span>L4 Creator</span>
+                        <span>L4</span>
                     </button>
                     <div></div>
                     <button class="cloud-btn" onclick="cloudClick(3)">
                         <div class="cloud-badge" data-level="3">0 &#9733;</div>
-                        <span>L3 Creator</span>
+                        <span>L3</span>
                     </button>
                     <div></div>
                     <button class="cloud-btn" onclick="cloudClick(2)">
                         <div class="cloud-badge" data-level="2">0 &#9733;</div>
-                        <span>L2 Creator</span>
+                        <span>L2</span>
                     </button>
                     <div></div>
                     <button class="cloud-btn" onclick="cloudClick(1)">
                         <div class="cloud-badge" data-level="1">0 &#9733;</div>
-                        <span>L1 Creator</span>
+                        <span>L1</span>
                     </button>
                     <div></div>
                 </div>
@@ -306,8 +306,8 @@
             responseBox.textContent = "Thinking...";
 
             try {
-              /*  const res = await fetch("http://localhost:8000/ask_ai", {*/
-                    const res = await fetch("https://smart-quiz-backend-nu.vercel.app/ask_ai", {
+                /*  const res = await fetch("http://localhost:8000/ask_ai", {*/
+                const res = await fetch("https://smart-quiz-backend-nu.vercel.app/ask_ai", {
                     method: "POST",
                     headers: {
                         "Content-Type": "application/json"
@@ -598,7 +598,17 @@
                 const jsonString = JSON.stringify(result, null, 2);
                 console.log(jsonString);
 
-                status.textContent = "Submitted! Check the console for the JSON.";
+                // status.textContent = "Submitted! You can access the score report under 'My Submissions'";
+
+                const helpMessage = document.getElementById("helpMessage");
+                helpMessage.innerHTML = "";   // remove any previous message
+
+                const alertDiv = document.createElement("div");
+                alertDiv.classList.add("alert", "alert-success")
+                alertDiv.textContent = "Submitted! You can access the score report under 'My Submissions'"
+
+                helpMessage.appendChild(alertDiv);
+                setTimeout(() => alertDiv.remove(), 5000);
             }
 
             async function needHelp(questionText, courseName) {
@@ -607,9 +617,9 @@
                 console.log("Course:", courseName);
                 try {
                     console.log(questionText)
-                    
+
                     /* const res = await fetch("http://localhost:8000/help_ai", { */
-                        const res = await fetch("https://smart-quiz-backend-nu.vercel.app/help_ai", {
+                    const res = await fetch("https://smart-quiz-backend-nu.vercel.app/help_ai", {
                         method: "POST",
                         headers: {
                             "Content-Type": "application/json"
